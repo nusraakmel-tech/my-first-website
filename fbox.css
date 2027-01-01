@@ -1,0 +1,84 @@
+.profile{
+    width: 240px;
+    padding: 20px;
+    background-color: lightgray;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    height: 280px;
+}
+.profile-info{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.user-pic{
+    object-fit: cover;
+    border-radius: 50%;
+    
+    width: 70px;
+    height:70px;
+}
+.online{
+    color: rgb(10, 189, 10);
+    font-size: 14px;
+}
+.text{
+    color: gray;
+    font-size: 16px;
+}
+.name{
+    font-size: 20px;
+}
+.user-inf{
+    margin: 6px 0;
+    line-height: 6px;
+
+}
+.user-info{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:15px 0;
+    p{
+        text-align: center;
+        font-size: 15px;
+    }
+}
+.buttons{
+    height: 40px;
+    display:flex;
+    justify-content: space-between;
+.invite:hover{
+    background-color: green;
+    cursor: pointer;
+} 
+.Dm:hover{
+    background-color: green;
+    cursor: pointer;
+}
+    
+}
+.invite{
+    background-color: blue;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-top:10px;
+    border: none;
+    border-radius: 6px;
+    width: 100px;
+    color: white;
+    font-size: 16px;
+}
+.Dm{
+    background-color: black;
+    color: white;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-top:10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+
+}
