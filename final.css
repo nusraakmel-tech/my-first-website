@@ -1,0 +1,83 @@
+.container{
+    display:flex;
+    width:280px;
+    height:380px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    background-color:white;
+    border-radius:10px;
+    justify-content:center;
+}
+body{
+    display:flex;
+    justify-content:center;
+    background-color:lightgray;
+}
+.icon{
+    display:flex;
+    flex-direction:column;
+    margin-top:10px;
+    line-height:0.5px;
+    align-items:center;
+}
+.pic{
+    height:60px;
+    width:60px;
+    border-radius:50%;
+    border:none;
+    background-color:lightskyblue;
+    font-size:30px;
+}
+.invite{
+    font-size:20px;
+    font-weight:bold;
+    font-family:ROBOTO ,arial;
+}
+.sign{
+    color:gray;
+    margin-top:5px;
+    margin-bottom:10px;
+    font-size:12px;
+}
+.con2{
+    display:flex;
+    flex-direction:column;
+    
+}
+.part1{
+    font-weight:bold;
+    font-family:ROBOTO ,arial;
+    font-size:12px;
+    margin-top:15px; 
+    
+}
+.con{
+    border-radius:8px;
+    border:1px solid rgb(185, 181, 181);
+    padding-top:10px;
+    padding-bottom:10px;
+    width:250px;
+    background-color:white;
+    color:gray;
+    padding-left:10px;
+    text-align:left;
+    margin-bottom:10px;
+    height:45px;
+    font-size:12px;
+
+   
+}
+.log{
+    background-color:rgb(57, 57, 249);
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:10px;
+    height
+    margin-top:15px;
+}
+.p{
+    font-size:12px;
+    color:gray;
+    text-align:center;
+    margin-top:20px;
+}
